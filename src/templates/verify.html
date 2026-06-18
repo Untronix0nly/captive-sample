@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Verify Code</title>
+</head>
+<body>
+    <h2>Enter SMS code</h2>
+
+    <form method="post" action="/verify-code">
+        <input type="hidden" name="phone" value="{{ phone }}">
+        <input type="hidden" name="client_ip" value="{{ client_ip }}">
+        <input type="hidden" name="client_mac" value="{{ client_mac }}">
+        <input type="hidden" name="redir" value="{{ redir }}">
+
+        <label>Code</label>
+        <input type="text" name="code" required>
+
+        <button type="submit">Login</button>
+    </form>
+</body>
+</html>
